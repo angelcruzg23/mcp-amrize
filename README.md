@@ -1,0 +1,2 @@
+# mcp-amrize
+MCP Amrize
